@@ -4,7 +4,7 @@
 
 Built on an **Arduino Uno**, an **L298N** motor driver and **six IR sensors**. The project is split into three sketches, one per challenge level, so each can be tuned on its own.
 
-![Wiring diagram](hardware/line_follower_diagram.png)
+![Wiring diagram](line_follower_diagram.png)
 
 **Demo video:** [Line Follower and Maze Solver Robot on YouTube](https://youtu.be/i6WbaZhUcss)
 
